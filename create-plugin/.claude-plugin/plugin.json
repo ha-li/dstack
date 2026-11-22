@@ -1,0 +1,9 @@
+{
+  "name": "create-plugin",
+  "version": "0.0.1",
+  "description": "Scaffolds a new Claude Code plugin (skills, agents, hooks, commands) and registers it in the marketplace.",
+  "author": {
+    "name": "ha-li"
+  },
+  "keywords": ["plugin", "scaffold", "skill", "marketplace"]
+}

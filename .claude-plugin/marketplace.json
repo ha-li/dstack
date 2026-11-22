@@ -22,7 +22,7 @@
       "author": {
         "name": "ha-li"
       }
-    }, 
+    },
     {
       "name": "architect",
       "source": "./architect",
@@ -35,6 +35,14 @@
       "name": "explain",
       "source": "./explain",
       "description": "Use when asked 'how does X work' type questions. If the scope is ambiguous, state your interpretation and explore. The user can redirect.",
+      "author": {
+        "name": "ha-li"
+      }
+    },
+    {
+      "name": "create-plugin",
+      "source": "./create-plugin",
+      "description": "Use when creating a new Claude Code plugin. Scaffolds skills, agents, hooks and registers it in the marketplace.",
       "author": {
         "name": "ha-li"
       }

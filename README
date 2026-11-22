@@ -33,5 +33,6 @@
   | `git-init-repo` | Connects a repo to a new remote and does the first push safely. Blocks force pushes. |
   | `pr-commit-plugin` | Writes commit messages, and checks staged files for secrets first. |
   | `dumbass` | Rewrites Claude's last answer in plain language. | 
+  | `create-plugin` | Scaffolds a new plugin (skills, agents, hooks) and registers it in the marketplace. |
   
   ## Example
