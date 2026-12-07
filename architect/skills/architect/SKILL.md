@@ -33,7 +33,8 @@ The target is whatever the user names (a package, a directory, a feature). If no
 5. **Sketch two genuinely different shapes.** Give types, signatures and module boundaries for each, not prose. The second shape must differ in structure, not in naming.
 6. **Pick one, against the three rules.** Use a short table, state the cost (files, tests, behavior changes), and recommend. Do not survey options you will not pursue.
 7. **Present the design shape.** Present the shape of the design, including key structs or classes, interfaces, method signatures, and give a brief description of the purpose of each structs/classes.
-8. **Plan the migration** as small, shippable steps where each step leaves the code building and passing. Name which steps change behavior. 
+8. **Plan the migration** as small, shippable steps where each step leaves the code building and passing. Name which steps change behavior.
+9. **Implement against the sketch.** Before jumping into the first step, check in with the user. Present the full migration steps. At the completion of each step, present the migration plan again, marking the completed and pending steps. Briefly summarize what the prior step accomplished, and the goal of the next step. Provide enough information to be a useful commit message.
 
 ## When implementing
 
