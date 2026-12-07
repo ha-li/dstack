@@ -10,7 +10,7 @@ Trace a system, audit it against three rules and redesign it where patching woul
 
 The target is whatever the user names (a package, a directory, a feature). If none is named, ask which system to look at before reading anything.
 
-## The thre rules
+## The three rules
 1. **One owner per piece of state.** Every piece of state is written and decided in exactly one place. Copies elsewere are derived, not stored.
 2. **One way to do each task.** A task is implemented once and called from elsewhere.
 3. **Callers know least.** A caller says what it wants and learns what happens. It does not sequence phases, read another module's storage, or branch on internal status values.
